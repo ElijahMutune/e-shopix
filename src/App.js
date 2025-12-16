@@ -8,6 +8,7 @@ import CustomerDashboard from "./pages/CustomerDashboard";
 import AddProduct from "./pages/AddProduct";
 import AddCategory  from "./pages/AddCategory";
 import GetUsers from "./components/GetUsers";
+import Products from "./pages/Products";
 
 
 function App() {
@@ -28,6 +29,7 @@ function App() {
                 <Route path="/add-category" element={<AddCategory />} />
                 <Route path="/add-product" element={<AddProduct />} />
                 <Route path="/users" element={<GetUsers/>}/>
+                <Route path="/Products" element={<Products/>}/>
 
             </Routes>
         </BrowserRouter>
